@@ -105,6 +105,27 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;text-a
 .out{width:100%;background:#3a1f26;color:#ff7a7a;border-radius:14px;padding:16px;font-size:17px;font-weight:700;text-align:center}
 .adl{margin:14px auto 0;color:var(--mut);font-size:14px;padding:8px 16px;text-align:center;display:block}.lo [hidden]{display:none}
 .fm{display:flex;flex-direction:column;gap:10px;margin-top:16px}.fm input{height:48px;border-radius:12px;border:1px solid #4a5f84;background:#1c2536;color:#fff;padding:0 14px;font:inherit;font-size:16px;width:100%}.fm .pri{background:#1a6fd0;border-radius:12px;height:48px;font-weight:700;text-align:center;font-size:16px}.tt{z-index:40}
+
+.lo{background:radial-gradient(120% 60% at 80% 40%,#16315e 0,transparent 60%),linear-gradient(#0d4f8c 0,#0b1d3d 120px,#0a1730 100%);justify-content:flex-start;padding:0 16px 24px;overflow:auto}
+.lo .lh{display:flex;align-items:center;justify-content:center;height:56px;margin:0 -16px 26px;padding-top:env(safe-area-inset-top,0px);background:rgba(15,90,160,.55);font-weight:700;font-size:17px}
+.lo .tab{display:inline-block;margin-top:6px;padding:10px 14px;border-radius:10px;background:#2a4163;color:#fff;font-size:14px}
+.lo .lb{display:block;margin:22px 0 8px;font-weight:600;font-size:15px}
+.lo .fm{margin-top:0;gap:0}
+.lo .fm input{background:#243b5c;border:0;border-radius:14px;height:50px;color:#fff}
+.lo .fm input::placeholder{color:#7f95b8}
+.lo .pw{position:relative}.lo .pw input{padding-right:48px}
+.lo .pw button{position:absolute;right:4px;top:0;width:44px;height:50px;color:#9fb4d6;font-size:20px;text-align:center}
+.lo .fm .pri{background:#4f9ae8;border-radius:14px;height:50px;margin-top:22px;color:#fff}
+.lo #lsw{margin-bottom:6px}.lo #lsw p.s{margin:0 0 10px;color:#9fb4d6;font-size:14px}
+.lo .lh{position:relative}.lo .lh #lbk{position:absolute;left:6px;bottom:0;width:48px;height:56px;font-size:34px;line-height:1;color:#fff;text-align:center}
+.lo .dan{font-size:38px;font-weight:900;letter-spacing:3px;color:#3b8ee8;margin:0 0 4px;font-style:italic}
+.lo .rg{display:flex;gap:10px}.lo .rg input{flex:1;min-width:0}
+.lo .lt{width:48px;height:50px;flex:none;border-radius:14px;background:#243b5c;color:#7f95b8;font-size:18px;font-weight:600;text-align:center}.lo .lt.set{color:#fff}.lo .lt.on{background:#1a63ff;color:#fff}
+.lo .lpn{margin-top:12px;border:1.5px solid #3b8ee8;border-radius:14px;background:rgba(36,59,92,.7);padding:14px 12px}.lo .lpn p{margin:0 0 12px;text-align:center;color:#5aa8ff;font-size:15px}
+.lo .lg{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}.lo .lg button{aspect-ratio:1;border:1.5px solid #c9d6ee;border-radius:10px;color:#fff;font-size:16px;text-align:center}.lo .lg button:active{background:#3b8ee8}
+#s-gate.on{display:flex;flex-direction:column;align-items:center;text-align:center}
+#s-gate .gi{margin-top:12vh}#s-gate h3{margin:34px 0 14px;font-size:17px}#s-gate p{margin:0;max-width:300px;color:#dfe6f2;font-size:15px;line-height:1.55}
+#s-gate .gb{margin-top:auto;width:100%;height:50px;border-radius:12px;background:linear-gradient(90deg,#123b82,#1a4fa8);color:#fff;font-weight:700;font-size:16px;text-align:center}
 </style></head><body>
 <div class="app">
 <section class="scr on" id="s-profile">
@@ -140,17 +161,18 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;text-a
  <p class="note">Жишээ өгөгдөл. Бодит мэдээлэл биш.</p>
 </section>
 <div class="tt" id="tt" role="status"></div>
+<section class="scr" id="s-gate"><svg class="gi" width="230" height="200" viewBox="0 0 230 200" aria-hidden="true"><ellipse cx="55" cy="55" rx="34" ry="14" fill="#e8eef9"/><ellipse cx="190" cy="105" rx="32" ry="24" fill="#dfe8f6"/><path d="M115 20c26 14 44 14 56 16v54c0 30-22 52-56 66-34-14-56-36-56-66V36c12-2 30-2 56-16z" fill="#5b8def"/><path d="M115 32c20 11 34 12 44 13v45c0 24-17 41-44 53-27-12-44-29-44-53V45c10-1 24-2 44-13z" fill="#7aa6f5"/><rect x="94" y="72" width="42" height="34" rx="7" fill="#fff"/><path d="M102 72v-9a13 13 0 0 1 26 0v9" fill="none" stroke="#fff" stroke-width="7"/><circle cx="115" cy="87" r="4.500" fill="#5b8def"/><rect x="62" y="66" width="108" height="20" rx="10" fill="#3f6fe0" opacity=".001"/><g fill="#fff"><circle cx="82" cy="119" r="4"/><circle cx="97" cy="119" r="4"/><circle cx="112" cy="119" r="4"/><circle cx="127" cy="119" r="4"/><circle cx="142" cy="119" r="4"/><circle cx="157" cy="119" r="4"/></g><rect x="48" y="128" width="62" height="58" rx="14" fill="#f3f6fc"/><g fill="none" stroke="#4a86e8" stroke-width="3" stroke-linecap="round"><path d="M64 150a15 15 0 0 1 30 0"/><path d="M70 164c0-6 0-10 2-14M79 168c1-8 1-12 1-18M88 164c0-6 0-9-1-13"/><path d="M60 158a19 19 0 0 1 38 0v6"/></g><circle cx="168" cy="36" r="18" fill="#3dbb6a"/><path d="M159 36l7 7 12-14" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Нэвтэрнэ үү</h3><p>Та нэвтрээгүй байна. ДАН танилт нэвтрэлтийн системээр нэвтрэх шаардлагатай.</p><button class="gb" id="gbtn">Нэвтрэх</button></section>
 <section class="scr" id="s-soon"><div class="emp">Энэ хэсэг загварт ороогүй байна.</div></section>
 <section class="scr" id="s-set">
  <div class="hd"><button class="sq" data-open="info" aria-label="Буцах">‹</button><h1>Тохиргоо</h1><span class="sq" style="visibility:hidden"></span></div>
  <div class="box" style="padding:12px"><button class="out" id="lg">Акаунтаас гарах</button></div>
 </section>
-<div class="lo" id="lo"><h2>Нэвтрэх</h2>
-<div id="lsw" hidden><p class="s">Өмнө нэвтэрсэн акаунт</p><div id="lol"></div></div>
-<div class="fm"><input id="lu" placeholder="Нэвтрэх нэр" autocapitalize="none" autocorrect="off" autocomplete="username" aria-label="Нэвтрэх нэр"><input id="lp" type="password" placeholder="Нууц үг" autocomplete="current-password" aria-label="Нууц үг"><button class="pri" id="lb">Нэвтрэх</button></div>
+<div class="lo" id="lo"><div class="lh"><button type="button" id="lbk" aria-label="Буцах">‹</button>Нэвтрэх</div><div class="dan" aria-label="DAN">DAN</div>
+<div id="lsw" hidden><p class="s">Акаунтууд (админ)</p><div id="lol"></div></div>
+<div class="fm" style="margin-top:14px"><div class="rg"><button type="button" class="lt" id="l1" aria-label="Эхний үсэг">Р</button><button type="button" class="lt" id="l2" aria-label="Хоёр дахь үсэг">Д</button><input id="lu" inputmode="numeric" maxlength="8" placeholder="Регистрийн дугаар" autocomplete="username" aria-label="Регистрийн дугаар"></div><div class="lpn" id="lpn" hidden><p id="lpt"></p><div class="lg" id="lg7"></div></div><span class="lb">Нууц үг</span><div class="pw"><input id="lp" type="password" placeholder="Нууц үг" autocomplete="current-password" aria-label="Нууц үг"><button type="button" id="eye" aria-label="Нууц үг харуулах">👁</button></div><button class="pri" id="lb">Нэвтрэх</button></div>
 <button class="adl" id="adb">Админ</button>
 <div id="adp" hidden><div class="nw"><input id="apw" type="password" placeholder="Админ нууц үг" aria-label="Админ нууц үг"><button id="apb">Орох</button></div></div>
-<div id="adn" hidden><div class="fm"><input id="lan" maxlength="30" placeholder="Шинэ акаунтын нэр" aria-label="Нэр"><input id="lau" maxlength="30" placeholder="Нэвтрэх нэр" autocapitalize="none" autocorrect="off" aria-label="Нэвтрэх нэр"><input id="lap" maxlength="30" placeholder="Нууц үг" aria-label="Нууц үг"><button class="pri" id="laa">+ Акаунт нэмэх</button></div><p class="note">Админ горим: акаунт нэмэх, устгах</p></div></div>
+<div id="adn" hidden><div class="fm"><input id="lan" maxlength="30" placeholder="Шинэ акаунтын нэр" aria-label="Нэр"><input id="lau" maxlength="30" placeholder="Регистрийн дугаар" autocapitalize="characters" autocorrect="off" aria-label="Регистрийн дугаар"><input id="lap" maxlength="30" placeholder="Нууц үг" aria-label="Нууц үг"><button class="pri" id="laa">+ Акаунт нэмэх</button></div><p class="note">Админ горим: акаунт нэмэх, устгах</p></div></div>
 <nav class="nav" aria-label="Үндсэн цэс">
  <button data-open="soon"><svg class="ni" width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 13.5 14 6.7a3 3 0 0 1 4 0l7.5 6.800V24a3 3 0 0 1-3 3h-13a3 3 0 0 1-3-3z"/><path d="M22 19v3"/></svg>Нүүр</button><button data-open="hist"><svg class="ni" width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h9l6 6v14a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z"/><path d="M18 5v4a2 2 0 0 0 2 2h4M10.500 17h7M10.500 21.500h5"/></svg>Үйлчилгээ</button>
  <button class="qr" data-open="soon" aria-label="QR уншуулах"><svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11V8a4 4 0 0 1 4-4h3M21 4h3a4 4 0 0 1 4 4v3M28 21v3a4 4 0 0 1-4 4h-3M11 28H8a4 4 0 0 1-4-4v-3"/><rect x="9.5" y="9.5" width="4.5" height="4.5" rx="1.4"/><rect x="18" y="9.5" width="4.5" height="4.5" rx="1.4"/><rect x="9.5" y="18" width="4.5" height="4.5" rx="1.4"/><circle cx="19" cy="19.5" r="1.3" fill="#fff" stroke="none"/><circle cx="23" cy="19.5" r="1.3" fill="#fff" stroke="none"/><circle cx="19" cy="23.5" r="1.3" fill="#fff" stroke="none"/></svg></button>
@@ -165,7 +187,7 @@ const OV0=PH+'<span class="v" style="top:25.7%;left:29.05%;font-size:2.6cqw;font
 let OV=OV0,card="";function mkcard(){card=`<div class="idc"><img class="bg" alt="" src="${IDBG}">${OV}</div>`}mkcard();
 function draw(){$("carw").style.display=shown?"":"none";$("rowbox").style.display=shown?"none":"";$("idw").innerHTML=shown?card:'<div class="hid">Мэдээлэл нуугдсан байна.<br>Дээрх товчийг асаавал харагдана.</div>'}
 function go(n){document.querySelectorAll(".scr").forEach(s=>s.classList.toggle("on",s.id=="s-"+n));$("np").setAttribute("aria-current",n!="soon");document.querySelector(".scr.on").scrollTop=0}
-document.addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o)return go(o.dataset.open);if(e.target.closest("[data-soon]"))go("soon")});
+document.addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o){if(OUT&&o.dataset.open!="soon")return go("gate");return go(o.dataset.open)}if(e.target.closest("[data-soon]"))go("soon")});
 $("chev").onclick=()=>{const o=$("sv").classList.toggle("open");$("chev").setAttribute("aria-expanded",o)};
 const card2=`<div class="id2"><div class="fl"></div><h2>ЖИШЭЭ ИРГЭНИЙ ҮНЭМЛЭХ<small>SAMPLE ID CARD</small></h2>
 <div class="ph"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.500"/><path d="M3.500 22c.8-5 4.300-7.500 8.500-7.500s7.700 2.500 8.500 7.500z"/></svg></div>
@@ -193,33 +215,44 @@ $("car").onclick=e=>{const c=e.target.closest(".id2s");if(c&&c.classList.contain
 const _d=$("drf").onclick;$("drf").onclick=()=>{_d();toast("Шинэчиллээ")};
 
 const OVS=[25.7,40.5,53.5,66.5,79.3,88.3].map(t=>'<span class="v" style="top:'+t+'%;left:29.05%;font-size:2.6cqw;font-weight:400;color:#000">Жишээ</span>').join("");
-let OUT=false,AC=[{n:"Д.Пүрэвсүрэн",id:"677591973043",em:"677591973043@e-mongolia.mn",p:1,u:"purevsuren",pw:"1234",seen:1}],ci=0,ak=0;
+let OUT=true,AC=[{n:"Д.Пүрэвсүрэн",id:"677591973043",em:"677591973043@e-mongolia.mn",p:1,u:"purevsuren",rg:"ПҮ99010112",pw:"1234",seen:0}],ci=0,ak=0;
 try{const z=JSON.parse(localStorage.getItem("acc")||"null");if(z&&z.a&&z.a.length){AC=z.a;ci=Math.min(z.c||0,AC.length-1);ak=z.k||0;OUT=!!z.o}}catch(e){}
-AC.forEach(a=>{if(!a.u)a.u=a.p?"purevsuren":String(a.id).toLowerCase();if(a.pw==null)a.pw="1234";if(a.seen==null)a.seen=1});
+function nr(t){return String(t||"").replace(/\s+/g,"").toUpperCase()}
+AC.forEach(a=>{if(!a.u)a.u=a.p?"purevsuren":String(a.id).toLowerCase();if(a.pw==null)a.pw="1234";if(a.seen==null)a.seen=1;if(!a.p&&/^ЖИШЭЭ-/.test(a.id))a.id=a.u;if(!a.rg)a.rg=a.p?"ПҮ99010112":a.id});
 function asave(){try{localStorage.setItem("acc",JSON.stringify({a:AC,c:ci,k:ak,o:OUT}))}catch(e){}}
 function esc(t){return t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function apply(){const a=AC[ci];$("mn").textContent=a.n;$("me2").textContent=a.em;$("rb").textContent=a.id;OV=a.p?OV0:OVS;mkcard();car();draw()}
 const ADMIN_PW="admin123";let ADM=false;
-function llist(){const v=AC.map((a,i)=>[a,i]).filter(x=>ADM||x[0].seen);$("lsw").hidden=!v.length;
- $("lol").innerHTML=v.map(([a,i])=>'<div class="ac"><button class="pk" data-i="'+i+'">'+esc(a.n)+'<small>'+esc(a.u)+'</small></button>'+(ADM&&!a.p?'<button class="dl" data-d="'+i+'" aria-label="Устгах">✕</button>':'<span aria-hidden="true">›</span>')+'</div>').join("")}
-function showLo(){ADM=false;$("adp").hidden=true;$("adn").hidden=true;$("apw").value="";$("lu").value="";$("lp").value="";llist();$("lo").classList.add("on")}
+function llist(){const v=AC.map((a,i)=>[a,i]).filter(x=>ADM);$("lsw").hidden=!v.length;
+ $("lol").innerHTML=v.map(([a,i])=>'<div class="ac"><button class="pk" data-i="'+i+'">'+esc(a.n)+'<small>'+esc(a.rg)+'</small></button>'+(ADM&&!a.p?'<button class="dl" data-d="'+i+'" aria-label="Устгах">✕</button>':'<span aria-hidden="true">›</span>')+'</div>').join("")}
+function showLo(){ADM=false;$("adp").hidden=true;$("adn").hidden=true;$("apw").value="";lreset();$("lp").value="";llist();$("lo").classList.add("on")}
 function login(i){ci=i;AC[i].seen=1;OUT=false;ADM=false;asave();$("lo").classList.remove("on");apply();go("profile")}
-$("lg").onclick=()=>{OUT=true;asave();showLo()};
+$("lg").onclick=()=>{OUT=true;asave();go("gate")};$("gbtn").onclick=showLo;
 $("lol").onclick=e=>{const d=e.target.closest("[data-d]"),p=e.target.closest("[data-i]");
  if(d&&ADM){const i=+d.dataset.d;AC.splice(i,1);if(ci==i)ci=0;else if(ci>i)ci--;asave();llist();return}
  if(p)login(+p.dataset.i)};
-function doLogin(){const u=$("lu").value.trim().toLowerCase(),p=$("lp").value;const i=AC.findIndex(a=>a.u.toLowerCase()==u&&a.pw===p);
- if(!u||i<0){toast("Нэвтрэх нэр эсвэл нууц үг буруу");return}login(i)}
-$("lb").onclick=doLogin;$("lu").onkeydown=$("lp").onkeydown=e=>{if(e.key=="Enter")doLogin()};
+let L=["",""],lw=-1;
+const LET="АБВГДЕЁЖЗИЙКЛМНОӨПРСТУҮФХЦЧШЩЪЫЬЭЮЯ".split("");
+$("lg7").innerHTML=LET.map(c=>'<button type="button" data-c="'+c+'">'+c+'</button>').join("");
+function lshow(){[0,1].forEach(k=>{const b=$("l"+(k+1));b.textContent=L[k]||(k?"Д":"Р");b.classList.toggle("set",!!L[k]);b.classList.toggle("on",lw==k)});$("lpn").hidden=lw<0;$("lpt").textContent=lw==1?"Хоёр дахь үсгийг сонгоно уу":"Эхний үсгийг сонгоно уу"}
+function lreset(){L=["",""];lw=-1;$("lu").value="";lshow()}
+$("l1").onclick=()=>{lw=lw==0?-1:0;lshow()};$("l2").onclick=()=>{lw=lw==1?-1:1;lshow()};
+$("lg7").onclick=e=>{const b=e.target.closest("button");if(!b)return;L[lw]=b.dataset.c;if(lw==0)lw=1;else{lw=-1;$("lu").focus()}lshow()};
+$("lu").oninput=()=>{$("lu").value=$("lu").value.replace(/\D/g,"").slice(0,8)};
+function doLogin(){if(!L[0]||!L[1]||$("lu").value.length<8){toast("Регистрийн дугаараа бүрэн оруулна уу");return}
+ const u=nr(L[0]+L[1]+$("lu").value),p=$("lp").value;const i=AC.findIndex(a=>nr(a.rg)==u&&a.pw===p);
+ if(i<0){toast("Регистрийн дугаар эсвэл нууц үг буруу");return}login(i)}
+$("lbk").onclick=()=>{lreset();$("lp").value="";$("lp").type="password";if(document.activeElement)document.activeElement.blur();$("lo").classList.remove("on");go("soon")};$("eye").onclick=()=>{const p=$("lp");p.type=p.type=="password"?"text":"password"};$("lb").onclick=doLogin;$("lu").onkeydown=$("lp").onkeydown=e=>{if(e.key=="Enter")doLogin()};
 $("adb").onclick=()=>{$("adp").hidden=!$("adp").hidden;if(!$("adp").hidden)$("apw").focus()};
 function adm(){if($("apw").value===ADMIN_PW){ADM=true;$("adp").hidden=true;$("adn").hidden=false;$("apw").value="";llist();toast("Админ горим")}else toast("Нууц үг буруу")}
 $("apb").onclick=adm;$("apw").onkeydown=e=>{if(e.key=="Enter")adm()};
 $("laa").onclick=()=>{if(!ADM)return;const n=$("lan").value.trim(),u=$("lau").value.trim(),p=$("lap").value;
  if(!n||!u||!p){toast("Бүх талбарыг бөглөнө үү");return}
  if(AC.length>=6){toast("Хамгийн ихдээ 6 акаунт");return}
- if(AC.some(a=>a.u.toLowerCase()==u.toLowerCase())){toast("Энэ нэвтрэх нэр бүртгэлтэй байна");return}
- ak++;const k=String(ak).padStart(3,"0");AC.push({n:n,id:"ЖИШЭЭ-"+k,em:u+"@e-mongolia.mn",u:u,pw:p,seen:0});
+ if(!/^[А-ЯЁӨҮ]{2}\d{8}$/.test(nr(u))){toast("Регистр: 2 үсэг + 8 тоо (жишээ ПҮ99010112)");return}
+ if(AC.some(a=>nr(a.rg)==nr(u))){toast("Энэ регистрийн дугаар бүртгэлтэй байна");return}
+ ak++;const k=String(ak).padStart(3,"0");AC.push({n:n,id:nr(u),rg:nr(u),em:nr(u).toLowerCase()+"@e-mongolia.mn",u:nr(u),pw:p,seen:0});
  $("lan").value=$("lau").value=$("lap").value="";asave();llist();toast("Акаунт нэмэгдлээ")};
-if(OUT)showLo();
+if(OUT)go("gate");
 ['gesturestart','gesturechange','gestureend'].forEach(e=>document.addEventListener(e,ev=>ev.preventDefault()));
 </script></body></html>

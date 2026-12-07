@@ -112,7 +112,8 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;text-a
 .lo .lb{display:block;margin:22px 0 8px;font-weight:600;font-size:15px}
 .lo .fm{margin-top:0;gap:0}
 .lo .fm input{background:#243b5c;border:0;border-radius:14px;height:50px;color:#fff}
-.lo .fm input::placeholder{color:#7f95b8}
+.lo .fm select{height:50px;border-radius:14px;border:0;background:#243b5c;color:#fff;padding:0 14px;font:inherit;font-size:16px;width:100%;margin-top:0}
+.fm input::placeholder{color:#7f95b8}
 .lo .pw{position:relative}.lo .pw input{padding-right:48px}
 .lo .pw button{position:absolute;right:4px;top:0;width:44px;height:50px;color:#9fb4d6;font-size:20px;text-align:center}
 .lo .fm .pri{background:#4f9ae8;border-radius:14px;height:50px;margin-top:22px;color:#fff}
@@ -129,6 +130,31 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;text-a
 .lo .lh{display:grid;grid-template-columns:56px 1fr 56px;align-items:center;box-sizing:content-box;height:56px;padding-top:calc(env(safe-area-inset-top,0px) + 8px);position:relative;z-index:2}
 .lo .lh span{text-align:center}
 .lo .lh #lbk{position:static;display:flex;align-items:center;justify-content:center;width:56px;height:56px;padding:0 0 4px;font-size:38px;line-height:1;color:#fff;background:none;border:0;-webkit-tap-highlight-color:transparent}
+
+#s-qr{background:#000;padding-top:calc(env(safe-area-inset-top,0px) + 14px)}
+#s-qr .qh{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+#s-qr .qh h1{font-size:17px;margin:0;font-weight:700}
+#s-qr .qb{width:40px;height:40px;border:0;background:none;color:#fff;font-size:30px;line-height:1;display:grid;place-items:center}
+#s-qr .qi{width:40px;height:40px;border-radius:12px;background:#fff;display:grid;place-items:center}
+#s-qr .qt{display:flex;background:#555;border-radius:14px;padding:5px;margin-bottom:34px}
+#s-qr .qt button{flex:1;height:44px;border:0;border-radius:10px;background:none;color:#fff;font:inherit;font-weight:700;font-size:15px}
+#s-qr .qt button.on{background:#fff;color:#000}
+#s-qr .fr{position:relative;width:min(280px,72%);aspect-ratio:1/1;margin:0 auto 36px}
+#s-qr .fr i{position:absolute;width:26%;height:26%;border:0 solid #fff}
+#s-qr .fr i:nth-child(1){left:0;top:0;border-left-width:5px;border-top-width:5px;border-top-left-radius:18px}
+#s-qr .fr i:nth-child(2){right:0;top:0;border-right-width:5px;border-top-width:5px;border-top-right-radius:18px}
+#s-qr .fr i:nth-child(3){left:0;bottom:0;border-left-width:5px;border-bottom-width:5px;border-bottom-left-radius:18px}
+#s-qr .fr i:nth-child(4){right:0;bottom:0;border-right-width:5px;border-bottom-width:5px;border-bottom-right-radius:18px}
+#s-qr .fl{position:absolute;left:50%;bottom:14%;transform:translateX(-50%);width:34px;height:40px;border:0;background:none;color:#fff;opacity:.8}
+#s-qr .fl.on{opacity:1;color:#ffd84a}
+#s-qr .qx{text-align:center;font-size:14px;line-height:1.5}
+#s-qr .qx b{display:block;font-size:16px;margin-bottom:16px}
+#s-qr .qx p{margin:0 0 14px}
+#s-qr .qa{display:block;width:100%;height:52px;border:0;border-radius:12px;background:#fff;color:#000;font:inherit;font-weight:700;font-size:16px;margin-top:70px}
+#s-qr .mq{display:none;text-align:center}
+#s-qr .mq canvas{width:min(240px,64%);background:#fff;padding:14px;border-radius:14px;image-rendering:pixelated}
+#s-qr .mq p{margin:14px 0 0;font-size:13px;color:#9fb0c9}
+#s-qr.m .sc{display:none}#s-qr.m .mq{display:block}
 </style></head><body>
 <div class="app">
 <section class="scr on" id="s-profile">
@@ -165,6 +191,14 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;text-a
 </section>
 <div class="tt" id="tt" role="status"></div>
 <section class="scr" id="s-gate"><svg class="gi" width="230" height="200" viewBox="0 0 230 200" aria-hidden="true"><ellipse cx="55" cy="55" rx="34" ry="14" fill="#e8eef9"/><ellipse cx="190" cy="105" rx="32" ry="24" fill="#dfe8f6"/><path d="M115 20c26 14 44 14 56 16v54c0 30-22 52-56 66-34-14-56-36-56-66V36c12-2 30-2 56-16z" fill="#5b8def"/><path d="M115 32c20 11 34 12 44 13v45c0 24-17 41-44 53-27-12-44-29-44-53V45c10-1 24-2 44-13z" fill="#7aa6f5"/><rect x="94" y="72" width="42" height="34" rx="7" fill="#fff"/><path d="M102 72v-9a13 13 0 0 1 26 0v9" fill="none" stroke="#fff" stroke-width="7"/><circle cx="115" cy="87" r="4.500" fill="#5b8def"/><rect x="62" y="66" width="108" height="20" rx="10" fill="#3f6fe0" opacity=".001"/><g fill="#fff"><circle cx="82" cy="119" r="4"/><circle cx="97" cy="119" r="4"/><circle cx="112" cy="119" r="4"/><circle cx="127" cy="119" r="4"/><circle cx="142" cy="119" r="4"/><circle cx="157" cy="119" r="4"/></g><rect x="48" y="128" width="62" height="58" rx="14" fill="#f3f6fc"/><g fill="none" stroke="#4a86e8" stroke-width="3" stroke-linecap="round"><path d="M64 150a15 15 0 0 1 30 0"/><path d="M70 164c0-6 0-10 2-14M79 168c1-8 1-12 1-18M88 164c0-6 0-9-1-13"/><path d="M60 158a19 19 0 0 1 38 0v6"/></g><circle cx="168" cy="36" r="18" fill="#3dbb6a"/><path d="M159 36l7 7 12-14" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Нэвтэрнэ үү</h3><p>Та нэвтрээгүй байна. ДАН танилт нэвтрэлтийн системээр нэвтрэх шаардлагатай.</p><button class="gb" id="gbtn">Нэвтрэх</button></section>
+<section class="scr" id="s-qr">
+ <div class="qh"><button class="qb" data-open="profile" aria-label="Буцах">‹</button><h1>QR код уншуулах</h1><span class="qi" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="16" cy="9" r="1.6" fill="#000"/><path d="M3.500 17l5-5 4 4 2.500-2.500 5 5"/></svg></span></div>
+ <div class="qt" id="qtab"><button class="on" data-t="0">QR уншуулах</button><button data-t="1">Миний QR</button></div>
+ <div class="sc"><div class="fr"><i></i><i></i><i></i><i></i><button class="fl" id="qfl" aria-label="Гэрэл"><svg width="30" height="36" viewBox="0 0 24 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="5" rx="1.500"/><path d="M6.500 7h11l-1 5v13a2 2 0 0 1-2 2h-5a2 2 0 0 1-2-2V12z"/><path d="M12 13v4"/></svg></button></div>
+ <div class="qx"><b>Дараах QR кодыг уншуулах боломжтой</b><p>e-mongolia.mn-д QR ашиглан нэвтрэх</p><p>Лавлагаа шалгах</p><p>Хурал, уулзалтын ирц бүртгэх</p></div>
+ <button class="qa" id="qar">AR камер нээх</button></div>
+ <div class="mq"><canvas id="qcv" width="21" height="21"></canvas><p>ЖИШЭЭ QR (загвар)</p></div>
+</section>
 <section class="scr" id="s-soon"><div class="emp">Энэ хэсэг загварт ороогүй байна.</div></section>
 <section class="scr" id="s-set">
  <div class="hd"><button class="sq" data-open="info" aria-label="Буцах">‹</button><h1>Тохиргоо</h1><span class="sq" style="visibility:hidden"></span></div>
@@ -175,10 +209,10 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;text-a
 <div class="fm" style="margin-top:14px"><div class="rg"><button type="button" class="lt" id="l1" aria-label="Эхний үсэг">Р</button><button type="button" class="lt" id="l2" aria-label="Хоёр дахь үсэг">Д</button><input id="lu" inputmode="numeric" maxlength="8" placeholder="Регистрийн дугаар" autocomplete="username" aria-label="Регистрийн дугаар"></div><div class="lpn" id="lpn" hidden><p id="lpt"></p><div class="lg" id="lg7"></div></div><span class="lb">Нууц үг</span><div class="pw"><input id="lp" type="password" placeholder="Нууц үг" autocomplete="current-password" aria-label="Нууц үг"><button type="button" id="eye" aria-label="Нууц үг харуулах">👁</button></div><button class="pri" id="lb">Нэвтрэх</button></div>
 <button class="adl" id="adb">Админ</button>
 <div id="adp" hidden><div class="nw"><input id="apw" type="password" placeholder="Админ нууц үг" aria-label="Админ нууц үг"><button id="apb">Орох</button></div></div>
-<div id="adn" hidden><div class="fm"><input id="lan" maxlength="30" placeholder="Шинэ акаунтын нэр" aria-label="Нэр"><input id="lau" maxlength="30" placeholder="Регистрийн дугаар" autocapitalize="characters" autocorrect="off" aria-label="Регистрийн дугаар"><input id="lap" maxlength="30" placeholder="Нууц үг" aria-label="Нууц үг"><input id="lam" inputmode="decimal" maxlength="3" placeholder="Хэдэн сар ашиглах (хоосон бол хугацаагүй)" aria-label="Хугацаа сараар"><button class="pri" id="laa">+ Акаунт нэмэх</button><button class="pri" id="lad" style="background:#8a3030">Регистрээр акаунт устгах</button></div><p class="note">Админ горим: акаунт нэмэх, устгах</p></div></div>
+<div id="adn" hidden><div class="fm"><input id="lan" maxlength="30" placeholder="Шинэ акаунтын нэр" aria-label="Нэр"><input id="lau" maxlength="30" placeholder="Регистрийн дугаар" autocapitalize="characters" autocorrect="off" aria-label="Регистрийн дугаар"><input id="lap" maxlength="30" placeholder="Нууц үг" aria-label="Нууц үг"><select id="lam" aria-label="Хугацаа"><option value="">Хугацаагүй</option><option value="1">1 сар</option><option value="2">2 сар</option><option value="3">3 сар</option><option value="6">6 сар</option><option value="12">12 сар</option></select><button class="pri" id="laa">+ Акаунт нэмэх</button><button class="pri" id="lad" style="background:#8a3030">Регистрээр акаунт устгах</button></div><p class="note">Админ горим: акаунт нэмэх, устгах</p></div></div>
 <nav class="nav" aria-label="Үндсэн цэс">
  <button data-open="soon"><svg class="ni" width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 13.5 14 6.7a3 3 0 0 1 4 0l7.5 6.800V24a3 3 0 0 1-3 3h-13a3 3 0 0 1-3-3z"/><path d="M22 19v3"/></svg>Нүүр</button><button data-open="hist"><svg class="ni" width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h9l6 6v14a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z"/><path d="M18 5v4a2 2 0 0 0 2 2h4M10.500 17h7M10.500 21.500h5"/></svg>Үйлчилгээ</button>
- <button class="qr" data-open="soon" aria-label="QR уншуулах"><svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11V8a4 4 0 0 1 4-4h3M21 4h3a4 4 0 0 1 4 4v3M28 21v3a4 4 0 0 1-4 4h-3M11 28H8a4 4 0 0 1-4-4v-3"/><rect x="9.5" y="9.5" width="4.5" height="4.5" rx="1.4"/><rect x="18" y="9.5" width="4.5" height="4.5" rx="1.4"/><rect x="9.5" y="18" width="4.5" height="4.5" rx="1.4"/><circle cx="19" cy="19.5" r="1.3" fill="#fff" stroke="none"/><circle cx="23" cy="19.5" r="1.3" fill="#fff" stroke="none"/><circle cx="19" cy="23.5" r="1.3" fill="#fff" stroke="none"/></svg></button>
+ <button class="qr" data-open="qr" aria-label="QR уншуулах"><svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11V8a4 4 0 0 1 4-4h3M21 4h3a4 4 0 0 1 4 4v3M28 21v3a4 4 0 0 1-4 4h-3M11 28H8a4 4 0 0 1-4-4v-3"/><rect x="9.5" y="9.5" width="4.5" height="4.5" rx="1.4"/><rect x="18" y="9.5" width="4.5" height="4.5" rx="1.4"/><rect x="9.5" y="18" width="4.5" height="4.5" rx="1.4"/><circle cx="19" cy="19.5" r="1.3" fill="#fff" stroke="none"/><circle cx="23" cy="19.5" r="1.3" fill="#fff" stroke="none"/><circle cx="19" cy="23.5" r="1.3" fill="#fff" stroke="none"/></svg></button>
  <button data-open="soon"><svg class="ni" width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 8V6.500h10V8M8.500 12h15"/><path d="M7 16.500h18l-1.600 8.500a3 3 0 0 1-3 2.500h-8.800a3 3 0 0 1-3-2.500z"/></svg>Нэмэлт</button><button data-open="profile" id="np" aria-current="true"><svg class="ni" width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="3.500" r="1.700" fill="currentColor"/><circle cx="16" cy="18" r="11.500" fill="currentColor"/><circle cx="16" cy="14.500" r="3.800" fill="#0b0f18"/><path d="M9.200 26c.9-4.200 3.700-6.200 6.800-6.200s5.900 2 6.800 6.200c-1.800 1.600-4.200 2.500-6.800 2.500s-5-.9-6.800-2.500z" fill="#0b0f18"/></svg>Профайл</button>
 </nav>
 </div>
@@ -255,7 +289,7 @@ async function doLogin(){if(!L[0]||!L[1]||$("lu").value.length<8){toast("Рег�
  if(DB.includes("YOUR-PROJECT")){toast("Серверийн тохиргоо хийгдээгүй байна");return}
  try{const r=await rget(u);if(!r||r.h!==await hsh(u+":"+p)){toast("Регистрийн дугаар эсвэл нууц үг буруу");return}
   if(r.e&&Date.now()>r.e){toast("Акаунтын хугацаа дууссан байна");return}
-  AC=AC.filter(a=>a.p);AC.push({n:r.n,id:u,rg:u,em:u.toLowerCase()+"@e-mongolia.mn",u:u,pw:"",seen:0});login(AC.length-1)}
+  AC=AC.filter(a=>a.p);const dg=BigInt("0x"+(await hsh("em:"+u)).slice(0,16)).toString().padStart(12,"1").slice(0,12).replace(/^0/,"6");AC.push({n:r.n,id:u,rg:u,em:dg+"@e-mongolia.mn",u:u,pw:"",seen:0});login(AC.length-1)}
  catch(e){toast("Сервертэй холбогдож чадсангүй")}}
 $("lbk").onclick=()=>{lreset();$("lp").value="";$("lp").type="password";if(document.activeElement)document.activeElement.blur();$("lo").classList.remove("on");go("soon")};$("eye").onclick=()=>{const p=$("lp");p.type=p.type=="password"?"text":"password"};$("lb").onclick=doLogin;$("lu").onkeydown=$("lp").onkeydown=e=>{if(e.key=="Enter")doLogin()};
 $("adb").onclick=()=>{$("adp").hidden=!$("adp").hidden;if(!$("adp").hidden)$("apw").focus()};
@@ -270,7 +304,7 @@ $("laa").onclick=async()=>{if(!ADM)return;const n=$("lan").value.trim(),u=$("lau
  if(!/^[А-ЯЁӨҮ]{2}\d{8}$/.test(nr(u))){toast("Регистр: 2 үсэг + 8 тоо (жишээ ПҮ99010112)");return}
  try{const rg=nr(u);if(await rget(rg)){toast("Энэ регистрийн дугаар бүртгэлтэй байна");return}
   const mo=parseFloat($("lam").value),ex=mo>0?Date.now()+Math.round(mo*30*864e5):0;
-  if(await rput(rg,n,await hsh(rg+":"+p),ex)){$("lam").value="";$("lan").value=$("lau").value=$("lap").value="";toast("Акаунт нэмэгдлээ")}else toast("Хадгалж чадсангүй")}
+  if(await rput(rg,n,await hsh(rg+":"+p),ex)){$("lam").selectedIndex=0;$("lan").value=$("lau").value=$("lap").value="";toast("Акаунт нэмэгдлээ")}else toast("Хадгалж чадсангүй")}
  catch(e){toast("Сервертэй холбогдож чадсангүй")}};
 $("lad").onclick=async()=>{if(!ADM)return;const u=nr($("lau").value);
  if(!/^[А-ЯЁӨҮ]{2}\d{8}$/.test(u)){toast("Устгах регистрийг дээрх талбарт бичнэ үү");return}
@@ -278,6 +312,15 @@ $("lad").onclick=async()=>{if(!ADM)return;const u=nr($("lau").value);
  catch(e){toast("Сервертэй холбогдож чадсангүй")}};
 /* Админ товч нэвтрэх дэлгэц дээр харагдахгүй; зөвхөн хаягийн төгсгөлд #admin нэмбэл гарна */
 if(location.hash!=="#admin")$("adb").style.display="none";
+
+/* QR дэлгэц (загвар: камер ажиллахгүй) */
+$("qtab").onclick=e=>{const b=e.target.closest("button");if(!b)return;[...$("qtab").children].forEach(k=>k.classList.toggle("on",k==b));$("s-qr").classList.toggle("m",b.dataset.t=="1")};
+$("qfl").onclick=()=>$("qfl").classList.toggle("on");
+$("qar").onclick=()=>toast("Энэ хэсэг загварт ороогүй байна");
+(function(){const c=$("qcv"),x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,21,21);x.fillStyle="#000";let r=12345;const R=()=>(r=(r*1103515245+12345)&0x7fffffff)/0x7fffffff;
+ const fin=(a,b)=>{for(let i=0;i<7;i++)for(let j=0;j<7;j++){const e=i==0||j==0||i==6||j==6||(i>=2&&i<=4&&j>=2&&j<=4);if(e)x.fillRect(a+i,b+j,1,1)}};
+ for(let i=0;i<21;i++)for(let j=0;j<21;j++){const f=(i<8&&j<8)||(i>12&&j<8)||(i<8&&j>12);if(!f&&R()>.52)x.fillRect(i,j,1,1)}
+ fin(0,0);fin(14,0);fin(0,14)})();
 if(OUT)go("gate");
 ['gesturestart','gesturechange','gestureend'].forEach(e=>document.addEventListener(e,ev=>ev.preventDefault()));
 </script></body></html>

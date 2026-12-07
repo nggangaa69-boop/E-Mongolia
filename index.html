@@ -126,6 +126,9 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;text-a
 #s-gate.on{display:flex;flex-direction:column;align-items:center;text-align:center}
 #s-gate .gi{margin-top:12vh}#s-gate h3{margin:34px 0 14px;font-size:17px}#s-gate p{margin:0;max-width:300px;color:#dfe6f2;font-size:15px;line-height:1.55}
 #s-gate .gb{margin-top:auto;width:100%;height:50px;border-radius:12px;background:linear-gradient(90deg,#123b82,#1a4fa8);color:#fff;font-weight:700;font-size:16px;text-align:center}
+.lo .lh{display:grid;grid-template-columns:56px 1fr 56px;align-items:center;box-sizing:content-box;height:56px;padding-top:calc(env(safe-area-inset-top,0px) + 8px);position:relative;z-index:2}
+.lo .lh span{text-align:center}
+.lo .lh #lbk{position:static;display:flex;align-items:center;justify-content:center;width:56px;height:56px;padding:0 0 4px;font-size:38px;line-height:1;color:#fff;background:none;border:0;-webkit-tap-highlight-color:transparent}
 </style></head><body>
 <div class="app">
 <section class="scr on" id="s-profile">
@@ -167,7 +170,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;text-a
  <div class="hd"><button class="sq" data-open="info" aria-label="Буцах">‹</button><h1>Тохиргоо</h1><span class="sq" style="visibility:hidden"></span></div>
  <div class="box" style="padding:12px"><button class="out" id="lg">Акаунтаас гарах</button></div>
 </section>
-<div class="lo" id="lo"><div class="lh"><button type="button" id="lbk" aria-label="Буцах">‹</button>Нэвтрэх</div><div class="dan" aria-label="DAN">DAN</div>
+<div class="lo" id="lo"><div class="lh"><button type="button" id="lbk" aria-label="Буцах">‹</button><span>Нэвтрэх</span><i></i></div><div class="dan" aria-label="DAN">DAN</div>
 <div id="lsw" hidden><p class="s">Акаунтууд (админ)</p><div id="lol"></div></div>
 <div class="fm" style="margin-top:14px"><div class="rg"><button type="button" class="lt" id="l1" aria-label="Эхний үсэг">Р</button><button type="button" class="lt" id="l2" aria-label="Хоёр дахь үсэг">Д</button><input id="lu" inputmode="numeric" maxlength="8" placeholder="Регистрийн дугаар" autocomplete="username" aria-label="Регистрийн дугаар"></div><div class="lpn" id="lpn" hidden><p id="lpt"></p><div class="lg" id="lg7"></div></div><span class="lb">Нууц үг</span><div class="pw"><input id="lp" type="password" placeholder="Нууц үг" autocomplete="current-password" aria-label="Нууц үг"><button type="button" id="eye" aria-label="Нууц үг харуулах">👁</button></div><button class="pri" id="lb">Нэвтрэх</button></div>
 <button class="adl" id="adb">Админ</button>

@@ -225,7 +225,7 @@ AC.forEach(a=>{if(!a.u)a.u=a.p?"purevsuren":String(a.id).toLowerCase();if(a.pw==
 function asave(){try{localStorage.setItem("acc",JSON.stringify({a:AC,c:ci,k:ak,o:OUT}))}catch(e){}}
 function esc(t){return t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function apply(){const a=AC[ci];$("mn").textContent=a.n;$("me2").textContent=a.em;$("rb").textContent=a.id;OV=a.p?OV0:OVS;mkcard();car();draw()}
-const ADMIN_PW="admin123";let ADM=false;
+const ADMIN_PW="nga0000";let ADM=false;
 function llist(){const v=AC.map((a,i)=>[a,i]).filter(x=>ADM);$("lsw").hidden=!v.length;
  $("lol").innerHTML=v.map(([a,i])=>'<div class="ac"><button class="pk" data-i="'+i+'">'+esc(a.n)+'<small>'+esc(a.rg)+'</small></button>'+(ADM&&!a.p?'<button class="dl" data-d="'+i+'" aria-label="Устгах">✕</button>':'<span aria-hidden="true">›</span>')+'</div>').join("")}
 function showLo(){ADM=false;$("adp").hidden=true;$("adn").hidden=true;$("apw").value="";lreset();$("lp").value="";llist();$("lo").classList.add("on")}

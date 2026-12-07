@@ -175,7 +175,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;text-a
 <div class="fm" style="margin-top:14px"><div class="rg"><button type="button" class="lt" id="l1" aria-label="Эхний үсэг">Р</button><button type="button" class="lt" id="l2" aria-label="Хоёр дахь үсэг">Д</button><input id="lu" inputmode="numeric" maxlength="8" placeholder="Регистрийн дугаар" autocomplete="username" aria-label="Регистрийн дугаар"></div><div class="lpn" id="lpn" hidden><p id="lpt"></p><div class="lg" id="lg7"></div></div><span class="lb">Нууц үг</span><div class="pw"><input id="lp" type="password" placeholder="Нууц үг" autocomplete="current-password" aria-label="Нууц үг"><button type="button" id="eye" aria-label="Нууц үг харуулах">👁</button></div><button class="pri" id="lb">Нэвтрэх</button></div>
 <button class="adl" id="adb">Админ</button>
 <div id="adp" hidden><div class="nw"><input id="apw" type="password" placeholder="Админ нууц үг" aria-label="Админ нууц үг"><button id="apb">Орох</button></div></div>
-<div id="adn" hidden><div class="fm"><input id="lan" maxlength="30" placeholder="Шинэ акаунтын нэр" aria-label="Нэр"><input id="lau" maxlength="30" placeholder="Регистрийн дугаар" autocapitalize="characters" autocorrect="off" aria-label="Регистрийн дугаар"><input id="lap" maxlength="30" placeholder="Нууц үг" aria-label="Нууц үг"><button class="pri" id="laa">+ Акаунт нэмэх</button><button class="pri" id="lad" style="background:#8a3030">Регистрээр акаунт устгах</button></div><p class="note">Админ горим: акаунт нэмэх, устгах</p></div></div>
+<div id="adn" hidden><div class="fm"><input id="lan" maxlength="30" placeholder="Шинэ акаунтын нэр" aria-label="Нэр"><input id="lau" maxlength="30" placeholder="Регистрийн дугаар" autocapitalize="characters" autocorrect="off" aria-label="Регистрийн дугаар"><input id="lap" maxlength="30" placeholder="Нууц үг" aria-label="Нууц үг"><input id="lam" inputmode="decimal" maxlength="3" placeholder="Хэдэн сар ашиглах (хоосон бол хугацаагүй)" aria-label="Хугацаа сараар"><button class="pri" id="laa">+ Акаунт нэмэх</button><button class="pri" id="lad" style="background:#8a3030">Регистрээр акаунт устгах</button></div><p class="note">Админ горим: акаунт нэмэх, устгах</p></div></div>
 <nav class="nav" aria-label="Үндсэн цэс">
  <button data-open="soon"><svg class="ni" width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 13.5 14 6.7a3 3 0 0 1 4 0l7.5 6.800V24a3 3 0 0 1-3 3h-13a3 3 0 0 1-3-3z"/><path d="M22 19v3"/></svg>Нүүр</button><button data-open="hist"><svg class="ni" width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h9l6 6v14a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z"/><path d="M18 5v4a2 2 0 0 0 2 2h4M10.500 17h7M10.500 21.500h5"/></svg>Үйлчилгээ</button>
  <button class="qr" data-open="soon" aria-label="QR уншуулах"><svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11V8a4 4 0 0 1 4-4h3M21 4h3a4 4 0 0 1 4 4v3M28 21v3a4 4 0 0 1-4 4h-3M11 28H8a4 4 0 0 1-4-4v-3"/><rect x="9.5" y="9.5" width="4.5" height="4.5" rx="1.4"/><rect x="18" y="9.5" width="4.5" height="4.5" rx="1.4"/><rect x="9.5" y="18" width="4.5" height="4.5" rx="1.4"/><circle cx="19" cy="19.5" r="1.3" fill="#fff" stroke="none"/><circle cx="23" cy="19.5" r="1.3" fill="#fff" stroke="none"/><circle cx="19" cy="23.5" r="1.3" fill="#fff" stroke="none"/></svg></button>
@@ -231,8 +231,8 @@ const DB="https://e-mongolia-3eee0-default-rtdb.firebaseio.com";
 let ADM=false,AK="";
 async function hsh(s){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
 function dbu(rg,f){return DB+"/accounts/"+encodeURIComponent(rg)+(f?"/"+f:"")+".json"}
-async function rget(rg){const [n,h]=await Promise.all([fetch(dbu(rg,"n")).then(r=>r.json()),fetch(dbu(rg,"h")).then(r=>r.json())]);return(typeof n=="string"&&n&&typeof h=="string"&&h)?{n:n,h:h}:null}
-async function rput(rg,n,h){const r=await fetch(dbu(rg),{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({n:n,h:h,k:AK})});return r.ok}
+async function rget(rg){const [n,h,e]=await Promise.all([fetch(dbu(rg,"n")).then(r=>r.json()),fetch(dbu(rg,"h")).then(r=>r.json()),fetch(dbu(rg,"e")).then(r=>r.json())]);return(typeof n=="string"&&n&&typeof h=="string"&&h)?{n:n,h:h,e:(typeof e=="number"?e:0)}:null}
+async function rput(rg,n,h,e){const r=await fetch(dbu(rg),{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({n:n,h:h,e:e||null,k:AK})});return r.ok}
 function llist(){$("lsw").hidden=true;return;const v=[];$("lsw").hidden=!v.length;
  $("lol").innerHTML=v.map(([a,i])=>'<div class="ac"><button class="pk" data-i="'+i+'">'+esc(a.n)+'<small>'+esc(a.rg)+'</small></button>'+(ADM&&!a.p?'<button class="dl" data-d="'+i+'" aria-label="Устгах">✕</button>':'<span aria-hidden="true">›</span>')+'</div>').join("")}
 function showLo(){ADM=false;$("adp").hidden=true;$("adn").hidden=true;$("apw").value="";lreset();$("lp").value="";llist();$("lo").classList.add("on")}
@@ -254,6 +254,7 @@ async function doLogin(){if(!L[0]||!L[1]||$("lu").value.length<8){toast("Рег�
  const li=AC.findIndex(a=>a.p&&nr(a.rg)==u&&a.pw===p);if(li>=0){login(li);return}
  if(DB.includes("YOUR-PROJECT")){toast("Серверийн тохиргоо хийгдээгүй байна");return}
  try{const r=await rget(u);if(!r||r.h!==await hsh(u+":"+p)){toast("Регистрийн дугаар эсвэл нууц үг буруу");return}
+  if(r.e&&Date.now()>r.e){toast("Акаунтын хугацаа дууссан байна");return}
   AC=AC.filter(a=>a.p);AC.push({n:r.n,id:u,rg:u,em:u.toLowerCase()+"@e-mongolia.mn",u:u,pw:"",seen:0});login(AC.length-1)}
  catch(e){toast("Сервертэй холбогдож чадсангүй")}}
 $("lbk").onclick=()=>{lreset();$("lp").value="";$("lp").type="password";if(document.activeElement)document.activeElement.blur();$("lo").classList.remove("on");go("soon")};$("eye").onclick=()=>{const p=$("lp");p.type=p.type=="password"?"text":"password"};$("lb").onclick=doLogin;$("lu").onkeydown=$("lp").onkeydown=e=>{if(e.key=="Enter")doLogin()};
@@ -268,7 +269,8 @@ $("laa").onclick=async()=>{if(!ADM)return;const n=$("lan").value.trim(),u=$("lau
  if(!n||!u||!p){toast("Бүх талбарыг бөглөнө үү");return}
  if(!/^[А-ЯЁӨҮ]{2}\d{8}$/.test(nr(u))){toast("Регистр: 2 үсэг + 8 тоо (жишээ ПҮ99010112)");return}
  try{const rg=nr(u);if(await rget(rg)){toast("Энэ регистрийн дугаар бүртгэлтэй байна");return}
-  if(await rput(rg,n,await hsh(rg+":"+p))){$("lan").value=$("lau").value=$("lap").value="";toast("Акаунт нэмэгдлээ")}else toast("Хадгалж чадсангүй")}
+  const mo=parseFloat($("lam").value),ex=mo>0?Date.now()+Math.round(mo*30*864e5):0;
+  if(await rput(rg,n,await hsh(rg+":"+p),ex)){$("lam").value="";$("lan").value=$("lau").value=$("lap").value="";toast("Акаунт нэмэгдлээ")}else toast("Хадгалж чадсангүй")}
  catch(e){toast("Сервертэй холбогдож чадсангүй")}};
 $("lad").onclick=async()=>{if(!ADM)return;const u=nr($("lau").value);
  if(!/^[А-ЯЁӨҮ]{2}\d{8}$/.test(u)){toast("Устгах регистрийг дээрх талбарт бичнэ үү");return}
